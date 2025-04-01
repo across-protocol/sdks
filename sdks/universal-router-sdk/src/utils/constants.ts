@@ -350,6 +350,20 @@ export const CHAIN_CONFIGS: { [key: number]: ChainConfig } = {
       },
     },
   },
+  // lens-mainnet
+  [232]: {
+    weth: '0xE5ecd226b3032910CEaa43ba92EE8232f8237553',
+    routerConfigs: {
+      [UniversalRouterVersion.V1_2]: {
+        address: '0x6ddD32cd941041D8b61df213B9f515A7D288Dc13',
+        creationBlock: 184132,
+      },
+      [UniversalRouterVersion.V2_0]: {
+        address: '0x6ddD32cd941041D8b61df213B9f515A7D288Dc13',
+        creationBlock: 184132,
+      },
+    },
+  },
 }
 
 export const UNIVERSAL_ROUTER_ADDRESS = (version: UniversalRouterVersion, chainId: number): string => {
